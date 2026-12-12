@@ -58,31 +58,6 @@ npm run preview
 
 部署后，在手机或电脑浏览器中打开同一个 HTTPS 链接即可使用。在支持安装的浏览器中，还可以通过菜单安装应用或添加到主屏幕。首次联网打开后，离线缓存准备就绪时可以断网使用。[^pwa]
 
-## 从代码学起
-
-先录入一条自己的单词。然后从 [WordEditor.tsx](src/components/WordEditor.tsx) 的 `save` 读起，找到 [App.tsx](src/App.tsx) 的 `saveWord`，再进入 [db.ts](src/database/db.ts) 看数据如何保存。回到页面时，[WordCard.tsx](src/components/WordCard.tsx) 会使用更新后的数据渲染表格。
-
-想了解词表、复习和导出各自使用哪些模块，见[目录与数据流](docs/architecture.md)。
-
-## 发布到 GitHub Pages
-
-1. 将源码提交并推送至 GitHub 仓库的 `main` 分支。
-2. 在仓库的 **Settings → Pages** 把 **Source** 设为 **GitHub Actions**。
-3. 在 **Actions → Check and publish Lexifill** 选择 `main` 并点击 **Run workflow**。它会执行测试，构建并发布 `dist/`。
-4. 打开工作流给出的 Pages HTTPS 地址。若之前在另一个地址保存过词表，可用 JSON 备份迁移。[^pages]
-
-首次提交与推送可以按以下顺序操作。将 `YOUR-USER` 和仓库名替换成实际值。
-
-```sh
-git status --short
-git add -- .
-git diff --cached --stat
-git commit -m "Build the Lexifill word completion app"
-git remote add origin https://github.com/YOUR-USER/lexifill.git
-git push -u origin main
-```
-
 项目采用 [MIT License](LICENSE)。
 
 [^pwa]: [MDN 关于在各平台安装网页应用的说明](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Installing)
-[^pages]: [Vite 的 GitHub Pages 部署说明](https://vite.dev/guide/static-deploy.html#github-pages)
