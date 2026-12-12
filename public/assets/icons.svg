@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6.3C9.4 4.5 6.3 4.3 3 5.5v12.8c3.3-1.2 6.4-1 9 .9 2.6-1.9 5.7-2.1 9-.9V5.5c-3.3-1.2-6.4-1-9 .8Zm0 0v12.9M6 9.3c1.4-.4 2.7-.2 3.8.3m4.4 0c1.1-.5 2.4-.7 3.8-.3"/></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8m-8 5h6"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M15.5 5.5l3 3M5 19l3.9-.8L19 8a2.1 2.1 0 0 0-3-3L5.8 15.1 5 19Z"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 4v11m-4-4 4 4 4-4M5 16v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="5.8"/><path d="m15 15 4.2 4.2"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5m4-5v5"/></symbol>
+  <symbol id="palette" viewBox="0 0 24 24"><path d="M21 12.5a9 9 0 1 0-8.2 8.5c1.4 0 1.7-1.3 1-2.4-.8-1.5.4-2.7 1.9-2.7H18c1.9 0 3-1.6 3-3.4Z"/><path d="M8 8h.01M12 6.5h.01m4 2h.01M6.5 12h.01" stroke-width="2.7"/></symbol>
+  <symbol id="printer" viewBox="0 0 24 24"><path d="M7 8V4h10v4m-10 9H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v6H7zm11-2h.01"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+</svg>
