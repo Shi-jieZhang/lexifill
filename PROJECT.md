@@ -11,7 +11,7 @@
 - V1.0 在公开站点默认展示公共词库，本机地址默认展示个人词表。公共词库由 `src/models/publicWords.json` 随应用构建，60 条自编搭配。复制到个人词表时按词头、词尾合并，个人修改不回写公共词库。仓库为 Shi-jieZhang/lexifill。
 - 在本机静态子路径验证了停服后离线重载、个人词表保留和 320、390、768 像素宽度下的三个页面。移动端真机安装待验证。
 
-- 工程名为 `lexifill`，现有界面名称为 Tolef。React 与 TypeScript 源码由 Vite 构建成 `dist/` 静态站点。各模块职责见 [目录与数据流](docs/architecture.md)。
+- 工程名为 `lexifill`，页头品牌名为 Lexifill。React 与 TypeScript 源码由 Vite 构建成 `dist/` 静态站点。各模块职责见 [目录与数据流](docs/architecture.md)。
 - 一条数据由 `id`、`head`、`tail`、`contexts` 组成。`contexts` 的每项存储 `before` 与 `after`。每个非空搭配是一道题，词尾逐格在题面输入，连字符和撇号预填。按回车或点击「检查答案」即可提交，留空任意一格计为答错，可重练。判分时将字母与分隔符合回完整词尾，忽略大小写。
 - 本机开发和预览共用根目录的 `vocabulary.json`，保存配置后浏览器自动读取，网页编辑写回同一文件。个人配置由 Git 忽略。纯静态部署沿用 `tolef:v1:` 浏览器存储，继续兼容版本 1 JSON 备份。导入会合并相同词头和词尾的搭配。HTML 导出是独立的彩色阅读文件。
 - `public/manifest.webmanifest` 提供安装元数据。构建通过实际产物生成离线资源清单及版本。GitHub Pages 通过相对路径部署，由手动触发的工作流发布。

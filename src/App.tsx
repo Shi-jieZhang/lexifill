@@ -85,9 +85,9 @@ export function App() {
       <a className="skip-link" href="#main-content">跳到主要内容</a>
       <header className="site-header">
         <div className="container header-inner">
-          <a className="brand" href="#words" aria-label="Tolef 词表">
+          <a className="brand" href="#words" aria-label="Lexifill 词表">
             <span className="brand-mark"><Icon name="book" /></span>
-            <span>Tolef<span className="brand-dot">.</span></span>
+            <span>Lexifill<span className="brand-dot">.</span></span>
           </a>
           <nav className="nav" aria-label="主要导航">
             {navigation.map(({ page: target, label, icon }) => (
